@@ -8,3 +8,4 @@
 ## 2026-12-19
 - M2 implementado, enviado e mesclado no [PR 27](https://github.com/nilberthsouza/poker-arena/pull/27).
 - Arena: médio x fácil, +282 ± 107 bb/100 em 2.000 mãos.
+- Multimesas e painel de estatísticas mesclados no [PR 31](https://github.com/nilberthsouza/poker-arena/pull/31).

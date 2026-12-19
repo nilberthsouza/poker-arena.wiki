@@ -4,6 +4,7 @@
 - [[Instalação e uso]]
 - [[Capturas de tela]]
 - [[Features]]
+- [[Multimesas e estatísticas]]
 - [[Regras de negócio]]
 - [[Arquitetura]]
 - [[Bots]]

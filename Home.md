@@ -2,12 +2,13 @@
 
 Texas Hold'em No-Limit no navegador contra bots, com um repositório para treinar a IA. Somente fichas fictícias.
 
-Hoje o motor (M1) e a mesa com bots fácil e médio (M2) estão prontos.
+Hoje estão prontos o motor, a mesa com bots fácil e médio, as multimesas e o painel de estatísticas.
 
 ## Páginas
 - [[Instalação e uso]]
 - [[Capturas de tela]]
 - [[Features]]
+- [[Multimesas e estatísticas]]
 - [[Regras de negócio]]
 - [[Arquitetura]]
 - [[Bots]]

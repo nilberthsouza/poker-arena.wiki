@@ -1,5 +1,3 @@
-Várias mesas e estatísticas ainda estão em pull request.
-
 ## Capturas de tela
 
 ### Várias mesas
