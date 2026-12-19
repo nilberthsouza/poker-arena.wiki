@@ -2,6 +2,7 @@
 
 - [[Home]]
 - [[Instalação e uso]]
+- [[Capturas de tela]]
 - [[Features]]
 - [[Regras de negócio]]
 - [[Arquitetura]]

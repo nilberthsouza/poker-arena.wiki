@@ -6,6 +6,7 @@ Hoje o motor (M1) e a mesa com bots fácil e médio (M2) estão prontos.
 
 ## Páginas
 - [[Instalação e uso]]
+- [[Capturas de tela]]
 - [[Features]]
 - [[Regras de negócio]]
 - [[Arquitetura]]
